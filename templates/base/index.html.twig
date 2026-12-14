@@ -1,0 +1,12 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Главная{% endblock %}
+
+{% block body %}
+    <h1>Каталог фильмов</h1>
+
+    <ul>
+        <li><a href="{{ path('movie_index') }}">Список фильмов</a></li>
+        <li><a href="{{ path('movie_random') }}">Случайный фильм</a></li>
+    </ul>
+{% endblock %}
